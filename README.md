@@ -1,8 +1,6 @@
 # Product Catalog Semantic Deduplication Pipeline
 
-A production-inspired MVP for detecting and resolving duplicate product listings in a large-scale e-commerce catalog, using semantic embeddings, ANN search, multi-signal scoring, graph clustering, and a precision-first decision framework.
-
-Built as a production-grade reference implementation for large-scale e-commerce catalog deduplication.
+A production-grade reference implementation for detecting and resolving duplicate product listings in large-scale e-commerce catalogs. Uses semantic embeddings, ANN search (HNSW), multi-signal scoring, graph clustering (Union-Find), and a precision-first decision framework.
 
 ---
 
