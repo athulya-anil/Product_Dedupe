@@ -1,0 +1,6 @@
+pandas>=2.0.0
+scikit-learn>=1.3.0
+numpy>=1.24.0
+# Optional: install for semantic embeddings (recommended)
+# If not installed, pipeline falls back to TF-IDF automatically
+sentence-transformers>=2.2.0

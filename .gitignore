@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv_st/
+.venv/
+venv/
+*.egg-info/
+
+# Outputs (generated at runtime)
+outputs/
+
+# OS
+.DS_Store
+
+# IDE
+.cursor/
+.vscode/
